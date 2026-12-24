@@ -95,6 +95,13 @@ __all__ = [
     "ApiKeyError",
     "ApiAttributeError",
     "ApiException",
+    "BadRequestException",
+    "NotFoundException",
+    "UnauthorizedException",
+    "ForbiddenException",
+    "ServiceException",
+    "ConflictException",
+    "UnprocessableEntityException",
     "AddMovieMethod",
     "AddMovieOptions",
     "AlternativeTitleResource",
@@ -307,6 +314,13 @@ from whisparr.exceptions import ApiValueError as ApiValueError
 from whisparr.exceptions import ApiKeyError as ApiKeyError
 from whisparr.exceptions import ApiAttributeError as ApiAttributeError
 from whisparr.exceptions import ApiException as ApiException
+from whisparr.exceptions import BadRequestException as BadRequestException
+from whisparr.exceptions import NotFoundException as NotFoundException
+from whisparr.exceptions import UnauthorizedException as UnauthorizedException
+from whisparr.exceptions import ForbiddenException as ForbiddenException
+from whisparr.exceptions import ServiceException as ServiceException
+from whisparr.exceptions import ConflictException as ConflictException
+from whisparr.exceptions import UnprocessableEntityException as UnprocessableEntityException
 
 # import models into sdk package
 from whisparr.models.add_movie_method import AddMovieMethod as AddMovieMethod
